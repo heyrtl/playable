@@ -1,58 +1,39 @@
 # Playable
 
-> Production-ready playable ads — optimized for speed and universal ad network compatibility.
+Custom 2D, 2.5D, and 3D HTML5 playable ads by Ratul Rahman, built from gameplay references and supplied assets. The showcase includes work built with TypeScript, HTML5 Canvas, and Three.js/WebGL.
 
-[![Playable Hero](https://raw.githubusercontent.com/heyrtl/playable/main/hero.gif)](https://heyrtl.github.io/playable/)
+[![Playable ads showcase](./hero.gif)](https://heyrtl.github.io/playable/)
 
-**[→ View Live Demos](https://heyrtl.github.io/playable/)**
+**[Browse the live gallery](https://heyrtl.github.io/playable/)**
 
----
+## Selected playable work
 
-## Featured Demos
+Open any of the 19 featured demos below. The gallery also lets you filter by dimension. Sizes are rounded and refer to each compiled HTML file.
 
-| Ad | Description | Size | Standard | Dimension |
-|----|-------------|------|----------|-----------|
-| [**Pixel Flow**](https://heyrtl.github.io/playable/ad/pixelflow/index.html) | Fast-paced hybrid casual with pixel art aesthetics | 61.1 KB | MRAID v2.0 | 2.5D |
-| [**Color Block Jam**](https://heyrtl.github.io/playable/ad/colorblock/index.html) | Colorful block clearing hybrid casual puzzle | 66.3 KB | MRAID v2.0 | 2.5D |
-| [**Royal Match**](https://heyrtl.github.io/playable/ad/royalmatch/index.html) | Match-3 puzzle with royal theme & special power-ups | 96.3 KB | MRAID v2.0 | 2.5D |
-| [**Block Crush**](https://heyrtl.github.io/playable/ad/blockcrush/index.html) | Wood Block Tetris Puzzle | 59.4 KB | MRAID v2.0 | 2.5D |
-| [**Arrows](https://heyrtl.github.io/playable/ad/arrows/index.html) |
-Arrows clearing Puzzle | 71.7 KB | MRAID v3.0 | 2D
-| [**LabSort**](https://heyrtl.github.io/playable/ad/labsort/index.html) | Laboratory color-water sorting mechanics | 87.6 KB | MRAID v2.0 | 2D |
-| [**Link Legends**](https://heyrtl.github.io/playable/ad/linklegends/index.html) | PvP Dot Linking Puzzle | 68.2 KB | MRAID v2.0 | 2.5D |
-| [**Block Blast**](https://heyrtl.github.io/playable/ad/blockblast/index.html) | Strategic block placement with satisfying chain-clears | 84.6 KB | MRAID v2.0 | 2D |
-| [**Bubble Shooter**](https://heyrtl.github.io/playable/ad/bubbleshooter/index.html) | Classic arcade bubble-popping with precision aiming | 75 KB | MRAID v2.0 | 2D |
-| [**Word Search**](https://heyrtl.github.io/playable/ad/wordsearch/index.html) | Find hidden words in a grid of letters | 47.7 KB | MRAID v2.0 | 2D |
-| [**Screw Puzzle**](https://heyrtl.github.io/playable/ad/screwpuzzle/index.html) | Unscrew puzzle mechanics with a wood theme | 76.7 KB | MRAID v2.0 | 2.5D |
-| [**Crazy Goaal!**](https://heyrtl.github.io/playable/ad/crazygoal/index.html) | Soccer-style gameplay with crazy physics | 563 KB | MRAID v2.0 | 3D |
+| Playable | Gameplay | Size | MRAID | Dimension |
+| --- | --- | ---: | --- | --- |
+| [All in Hole](https://heyrtl.github.io/playable/ad/allinhole/) | Black-hole puzzle rebuilt from an App Store screenshot | 641 KB | v3.0 | 3D |
+| [Mob Control](https://heyrtl.github.io/playable/ad/mobcontrol/) | Send crowds through multiplier gates and attack the enemy base | 666 KB | v3.0 | 3D |
+| [Royal Smash!](https://heyrtl.github.io/playable/ad/royalsmash/) | Fire a cannon to trigger physics-driven chain reactions | 961 KB | v3.0 | 3D |
+| [Hunter Assassin](https://heyrtl.github.io/playable/ad/hunter/) | Sneak up on enemies in a top-down stealth-action game | 669 KB | v3.0 | 3D |
+| [Magic Sort](https://heyrtl.github.io/playable/ad/magicsort/) | Sort colored liquids into matching containers | 669 KB | v3.0 | 3D |
+| [Food Hunt](https://heyrtl.github.io/playable/ad/foodhunt/) | Deploy color-matched ant swarms to clear a pixel-art board | 698 KB | v3.0 | 3D |
+| [Pixel Gun 3D](https://heyrtl.github.io/playable/ad/pixelgun/) | First-person shooter rebuilt from a video reference | 676 KB | v3.0 | 3D |
+| [Bus Traffic Fever!](https://heyrtl.github.io/playable/ad/bustraffic/) | Clear a bus jam by dispatching vehicles in order | 676 KB | v3.0 | 3D |
+| [Arrows (3D Edition)](https://heyrtl.github.io/playable/ad/arrowflow/) | Tap arrows out of a 3D board | 638 KB | v3.0 | 3D |
+| [Knock It Down](https://heyrtl.github.io/playable/ad/knockitdown/) | Aim a cannon and topple structures with physics | 790 KB | v3.0 | 3D |
+| [Royal Match](https://heyrtl.github.io/playable/ad/royalmatch/) | Match tiles and trigger power-ups | 96 KB | v2.0 | 2.5D |
+| [Color Block Jam](https://heyrtl.github.io/playable/ad/colorblock/) | Slide colored blocks to clear the board | 66 KB | v2.0 | 2.5D |
+| [Pixel Flow](https://heyrtl.github.io/playable/ad/pixelflow/) | Match colors to clear pixel art | 61 KB | v2.0 | 2.5D |
+| [Block Blast!](https://heyrtl.github.io/playable/ad/blockblast/) | Place blocks and chain line clears | 85 KB | v2.0 | 2D |
+| [Arrows](https://heyrtl.github.io/playable/ad/arrows/) | Tap arrows in order to clear the board | 72 KB | v3.0 | 2D |
+| [Link Legends](https://heyrtl.github.io/playable/ad/linklegends/) | Link matching dots | 68 KB | v2.0 | 2.5D |
+| [Bubble Shooter](https://heyrtl.github.io/playable/ad/bubbleshooter/) | Aim and pop matching bubbles | 75 KB | v2.0 | 2D |
+| [Block Crush](https://heyrtl.github.io/playable/ad/blockcrush/) | Fit wooden blocks into a grid | 59 KB | v2.0 | 2.5D |
+| [Word Search Explorer](https://heyrtl.github.io/playable/ad/wordsearch/) | Find hidden words in a letter grid | 48 KB | v2.0 | 2D |
 
-<details>
-<summary>More demos</summary>
+## Contact and licensing
 
-| Ad | Description | Size |
-|----|-------------|------|
-| [**Frost World**](https://heyrtl.github.io/playable/ad/frostworld/index.html) | 4X resource management & survival in a frozen world | 258 KB |
-| [**Gem Matcher**](https://heyrtl.github.io/playable/ad/gemmatcher/index.html) | Match-3 puzzle with instant gratification loops | 176 KB |
-| [**Dragon Merge**](https://heyrtl.github.io/playable/ad/dragonmerge/index.html) | Merge-2 progression with mythical creatures | 241 KB |
-| [**Cookie Empire**](https://heyrtl.github.io/playable/ad/cookieempire/index.html) | Hyper-casual idle clicker with growth curves | 188 KB |
-| [**Word Match**](https://heyrtl.github.io/playable/ad/wordmatch/index.html) | Fast-paced bilingual word puzzles | 198 KB |
+For playable ad or licensing inquiries, email [ratul@adquirk.com](mailto:ratul@adquirk.com).
 
-</details>
-
----
-
-All playables load in **< 300ms on 3G** and are compatible with universal ad networks out of the box.
-
----
-
-## About
-
-Part of [TouchPlay](https://touchplay.dev) — The fastest way to ship custom playable ads.
-
-For inquiries: [hello@ratul-rahman.com](mailto:hello@ratul-rahman.com)
-
----
-
-## License
-
-© 2026 Ratul Rahman. All rights reserved. See [LICENSE](./LICENSE) for terms.
+This repository hosts compiled HTML builds for portfolio review. © 2026 Ratul Rahman. All rights reserved. See the [license](./LICENSE) for usage terms.
