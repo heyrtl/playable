@@ -361,7 +361,8 @@
             background: var(--accent-dim);
         }
 
-        .demo-card.is-filtered-out {
+        .demo-card.is-filtered-out,
+        .demo-card.is-filtered-out + .demo-variants {
             display: none;
         }
 
@@ -393,8 +394,31 @@
             transform: translateY(0) perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
         }
 
-        .demo-card+.demo-card {
+        .demo-card+.demo-card,
+        .demo-variants + .demo-card {
             margin-top: 8px;
+        }
+
+        .demo-variants {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 6px 12px 0;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+        }
+
+        .demo-variants a {
+            padding: 5px 9px;
+            color: var(--accent-light);
+            border-bottom: 1px solid var(--border-hover);
+            text-decoration: none;
+        }
+
+        .demo-variants a:hover,
+        .demo-variants a:focus-visible {
+            background: var(--accent-dim);
         }
 
         .demo-card:hover {
@@ -1103,7 +1127,7 @@
                         </div>
                         <div class="demo-bottom">
                             <div class="demo-stats">
-                                <span class="stat">698 KB</span>
+                                <span class="stat">701 KB</span>
                                 <span class="stat-sep"></span>
                                 <span class="stat">MRAID v3.0</span>
                                 <span class="stat-sep"></span>
@@ -1123,6 +1147,13 @@
                             <path d="M8 5v14l11-7z" />
                         </svg></span>
                 </a>
+
+                <nav class="demo-variants" aria-label="Food Hunt variants">
+                    <span aria-hidden="true">Variants</span>
+                    <a href="ad/foodhunt/">Control</a>
+                    <a href="ad/foodhunt/hook/">Hook</a>
+                    <a href="ad/foodhunt/look/">Look</a>
+                </nav>
 
                 <a href="ad/pixelgun/" id="pixelgun" class="demo-card" data-industry="midcore" data-taxonomy="shooter"
                     data-mechanic="fps">

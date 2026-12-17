@@ -17,7 +17,7 @@ Open any of the 19 featured demos below. The gallery also lets you filter by dim
 | [Royal Smash!](https://heyrtl.github.io/playable/ad/royalsmash/) | Fire a cannon to trigger physics-driven chain reactions | 961 KB | v3.0 | 3D |
 | [Hunter Assassin](https://heyrtl.github.io/playable/ad/hunter/) | Sneak up on enemies in a top-down stealth-action game | 669 KB | v3.0 | 3D |
 | [Magic Sort](https://heyrtl.github.io/playable/ad/magicsort/) | Sort colored liquids into matching containers | 669 KB | v3.0 | 3D |
-| [Food Hunt](https://heyrtl.github.io/playable/ad/foodhunt/) | Deploy color-matched ant swarms to clear a pixel-art board | 698 KB | v3.0 | 3D |
+| [Food Hunt](https://heyrtl.github.io/playable/ad/foodhunt/) | Deploy color-matched ant swarms to clear a pixel-art board | 701 KB | v3.0 | 3D |
 | [Pixel Gun 3D](https://heyrtl.github.io/playable/ad/pixelgun/) | First-person shooter rebuilt from a video reference | 676 KB | v3.0 | 3D |
 | [Bus Traffic Fever!](https://heyrtl.github.io/playable/ad/bustraffic/) | Clear a bus jam by dispatching vehicles in order | 676 KB | v3.0 | 3D |
 | [Arrows (3D Edition)](https://heyrtl.github.io/playable/ad/arrowflow/) | Tap arrows out of a 3D board | 638 KB | v3.0 | 3D |
@@ -31,6 +31,12 @@ Open any of the 19 featured demos below. The gallery also lets you filter by dim
 | [Bubble Shooter](https://heyrtl.github.io/playable/ad/bubbleshooter/) | Aim and pop matching bubbles | 75 KB | v2.0 | 2D |
 | [Block Crush](https://heyrtl.github.io/playable/ad/blockcrush/) | Fit wooden blocks into a grid | 59 KB | v2.0 | 2.5D |
 | [Word Search Explorer](https://heyrtl.github.io/playable/ad/wordsearch/) | Find hidden words in a letter grid | 48 KB | v2.0 | 2D |
+
+### Food Hunt variants
+
+- [Control](https://heyrtl.github.io/playable/ad/foodhunt/) starts on a 34×30 Winter Wonderland puzzle with warm sandy ground and five empty holding pads.
+- [Hook](https://heyrtl.github.io/playable/ad/foodhunt/hook/) starts mid-action on the same board. Four pads are already loaded, the fifth pulses, and “1 SLOT LEFT! UNBLOCK PADS!” stays on screen until the first tap.
+- [Look](https://heyrtl.github.io/playable/ad/foodhunt/look/) keeps Control’s static start and mechanics. The Deep Emerald Diner Turf reskin features a dark tray, a burger, fries, donut, and pizza mosaic, and a matching emerald end card.
 
 ## Contact and licensing
 
