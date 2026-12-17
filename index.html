@@ -361,8 +361,7 @@
             background: var(--accent-dim);
         }
 
-        .demo-card.is-filtered-out,
-        .demo-card.is-filtered-out + .demo-variants {
+        .demo-card.is-filtered-out {
             display: none;
         }
 
@@ -394,9 +393,24 @@
             transform: translateY(0) perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
         }
 
-        .demo-card+.demo-card,
-        .demo-variants + .demo-card {
+        .demo-card+.demo-card {
             margin-top: 8px;
+        }
+
+        .demo-primary-link {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .demo-primary-link::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+        }
+
+        .demo-primary-link:focus-visible::after {
+            outline: 2px solid var(--accent-light);
+            outline-offset: -2px;
         }
 
         .demo-variants {
@@ -404,12 +418,14 @@
             align-items: center;
             flex-wrap: wrap;
             gap: 8px;
-            padding: 6px 12px 0;
+            margin-top: 4px;
             font-size: 0.75rem;
             color: var(--text-secondary);
         }
 
         .demo-variants a {
+            position: relative;
+            z-index: 1;
             padding: 5px 9px;
             color: var(--accent-light);
             border-bottom: 1px solid var(--border-hover);
@@ -434,6 +450,7 @@
 
         .card-arrow {
             position: absolute;
+            pointer-events: none;
             top: 50%;
             right: 20px;
             width: 34px;
@@ -1114,16 +1131,22 @@
                     </span>
                 </a>
 
-                <a href="ad/foodhunt/" id="foodhunt" class="demo-card" data-industry="hybrid-casual"
+                <article id="foodhunt" class="demo-card" data-industry="hybrid-casual"
                     data-taxonomy="sort-puzzle" data-mechanic="color-matching">
                     <div class="demo-image-wrapper">
                         <img src="ad/foodhunt/promo.png" alt="Food Hunt" class="demo-image" loading="lazy">
                     </div>
                     <div class="demo-content">
                         <div class="demo-top">
-                            <h3 class="demo-title">Food Hunt</h3>
+                            <h3 class="demo-title"><a href="ad/foodhunt/" class="demo-primary-link">Food Hunt</a></h3>
                             <p class="demo-description">Reference: Funfinity · Deploy color-matched ant swarms to clear
                                 a pixel-art board</p>
+                            <nav class="demo-variants" aria-label="Food Hunt variants">
+                                <span aria-hidden="true">Variants</span>
+                                <a href="ad/foodhunt/">Control</a>
+                                <a href="ad/foodhunt/hook/">Hook</a>
+                                <a href="ad/foodhunt/look/">Look</a>
+                            </nav>
                         </div>
                         <div class="demo-bottom">
                             <div class="demo-stats">
@@ -1146,14 +1169,7 @@
                             fill="currentColor">
                             <path d="M8 5v14l11-7z" />
                         </svg></span>
-                </a>
-
-                <nav class="demo-variants" aria-label="Food Hunt variants">
-                    <span aria-hidden="true">Variants</span>
-                    <a href="ad/foodhunt/">Control</a>
-                    <a href="ad/foodhunt/hook/">Hook</a>
-                    <a href="ad/foodhunt/look/">Look</a>
-                </nav>
+                </article>
 
                 <a href="ad/pixelgun/" id="pixelgun" class="demo-card" data-industry="midcore" data-taxonomy="shooter"
                     data-mechanic="fps">
@@ -1875,10 +1891,11 @@ ratul@adquirk.com</pre>
         // Generate QR codes for all cards
         document.querySelectorAll('.demo-card').forEach((card) => {
             const qrEl = card.querySelector('.demo-qr');
-            if (!qrEl) return;
+            const href = card.getAttribute('href') ?? card.querySelector('.demo-primary-link')?.getAttribute('href');
+            if (!qrEl || !href) return;
 
             new QRCode(qrEl, {
-                text: new URL(card.getAttribute('href'), window.location.href).href,
+                text: new URL(href, window.location.href).href,
                 // Render larger than its CSS display size so QR edges stay crisp on high-DPI screens.
                 width: 192,
                 height: 192,
